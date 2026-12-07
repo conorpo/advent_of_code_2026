@@ -10,4 +10,9 @@ public static class TextReaderExtensions
             yield return line;
         }
     }
+
+    public static void Reset(this StreamReader reader) {
+        reader.BaseStream.Seek(0, SeekOrigin.Begin);
+        reader.DiscardBufferedData();
+    }
 }
