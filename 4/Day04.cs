@@ -13,7 +13,7 @@ public partial class Day04 : IDay<long, long>
     public long part2(string[] lines)
     {
         var barcode = String.Concat(lines);
-        return min_instructions(barcode); // constant factor too big, fft pays for larger n
+        return min_instructions(barcode); // constant factor too big, fft pays off for larger n
         // var n = barcode.Length;
         // char[] colors = { 'r', 'o', 'y', 'g', 'b', 'v' };
         // var is_set = new int[n];

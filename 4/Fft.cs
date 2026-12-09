@@ -39,7 +39,6 @@ public partial class Day04
         return res;
     }
 
-    // Moves element i to the index whose binary digits are i's reversed (e.g. 001 <-> 100 for n = 8).
     void bit_reverse_permute(Complex[] values) {
         var n = values.Length;
         for (int i = 1, j = 0; i < n; i++)
